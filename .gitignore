@@ -1,5 +1,5 @@
 client/node_modules
-clinet/.eslintcache
+client/build
+client/.eslintcache
 server/node_modules
-.vscode/*
-coverage/*
+coverage
